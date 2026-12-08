@@ -1,6 +1,6 @@
 {
- "code": 36,
- "name": "1.7",
+ "code": 37,
+ "name": "1.8",
  "url": "https://greyline2207.github.io/walls/",
- "notes": "Home-screen widgets: Nothing-style dot-matrix clock, analog clock, battery ring, weather, calendar, quote, wallpaper photo and quick toggles. Dark, light or glass, and resizable."
+ "notes": "Smoother and lighter: less battery use for living wallpapers, instant reactions when you tap your character, faster video import, a widgets screen that opens instantly, a flashlight toggle that stays in sync, and fixes for background drain."
 }
