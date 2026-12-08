@@ -1,0 +1,94 @@
+{
+ "items": [
+  {
+   "id": "moon_peaks",
+   "name": "Moon Peaks",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/moon_peaks_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/moon_peaks_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/moon_peaks_fg.png"
+  },
+  {
+   "id": "ember_dunes",
+   "name": "Ember Dunes",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/ember_dunes_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/ember_dunes_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/ember_dunes_fg.png"
+  },
+  {
+   "id": "neon_skyline",
+   "name": "Neon Skyline",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/neon_skyline_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/neon_skyline_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/neon_skyline_fg.png"
+  },
+  {
+   "id": "aurora_fjord",
+   "name": "Aurora Fjord",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/aurora_fjord_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/aurora_fjord_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/aurora_fjord_fg.png"
+  },
+  {
+   "id": "sakura_dusk",
+   "name": "Sakura Dusk",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/sakura_dusk_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/sakura_dusk_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/sakura_dusk_fg.png"
+  },
+  {
+   "id": "red_planet",
+   "name": "Red Planet",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/red_planet_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/red_planet_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/red_planet_fg.png"
+  },
+  {
+   "id": "liquid_chrome",
+   "name": "Liquid Gold",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/liquid_chrome_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/liquid_chrome.mp4"
+  },
+  {
+   "id": "galaxy_swirl",
+   "name": "Galaxy Swirl",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/galaxy_swirl_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/galaxy_swirl.mp4"
+  },
+  {
+   "id": "aurora_flow",
+   "name": "Aurora Flow",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/aurora_flow_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/aurora_flow.mp4"
+  },
+  {
+   "id": "dot_wave",
+   "name": "Dot Wave",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/dot_wave_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/dot_wave.mp4"
+  },
+  {
+   "id": "synthwave",
+   "name": "Synthwave",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/synthwave_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/synthwave.mp4"
+  },
+  {
+   "id": "ink_bloom",
+   "name": "Ink Bloom",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/ink_bloom_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/ink_bloom.mp4"
+  }
+ ]
+}
