@@ -1,1 +1,6 @@
-{ "code": 32, "name": "1.3", "url": "https://greyline2207.github.io/walls/", "notes": "New: My avatar. Turn your selfie into a cartoon that lives on your wallpaper and reacts when you tap it or shake the phone." }
+{
+ "code": 33,
+ "name": "1.4",
+ "url": "https://greyline2207.github.io/walls/",
+ "notes": "Movie-style 3D avatar: make a Pixar-like character of yourself with free Gemini, one picture per mood. It lives in front of your clock with depth parallax, and you can tap its tummy, cheeks or hair, or shake the phone."
+}
