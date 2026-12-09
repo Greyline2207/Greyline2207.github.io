@@ -1,6 +1,6 @@
 {
- "code": 4,
- "name": "0.4",
+ "code": 5,
+ "name": "0.5",
  "url": "https://greyline2207.github.io/gyro/",
- "notes": "Full coach: a floating bubble guides every gun and scope, reads your settings screen and tells you what to change. Custom layouts with an in-game guide."
+ "notes": "New coach: gun groups (test one gun, all similar guns covered), settings from screenshots, scope check, Camera and ADS tests, smart 2\u20138 finger layouts with a 30-second play test."
 }
