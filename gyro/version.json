@@ -1,6 +1,6 @@
 {
- "code": 3,
- "name": "0.3",
+ "code": 4,
+ "name": "0.4",
  "url": "https://greyline2207.github.io/gyro/",
- "notes": "Floating values sheet over the game, and save your game sensitivity code in GyroLab."
+ "notes": "Full coach: a floating bubble guides every gun and scope, reads your settings screen and tells you what to change. Custom layouts with an in-game guide."
 }
