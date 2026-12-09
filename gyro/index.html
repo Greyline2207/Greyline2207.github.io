@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GyroLab · gyro sensitivity tuner</title>
+<style>
+body{margin:0;background:#0e0f12;color:#e8eaee;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:560px;margin:0 auto;padding:48px 22px}
+h1{font-size:40px;margin:0 0 6px}h1 span{color:#ffb020}
+p{color:#b8bdc6;line-height:1.55}
+.btn{display:block;text-align:center;background:#ffb020;color:#000;font-weight:700;padding:16px;border-radius:14px;text-decoration:none;font-size:18px;margin:26px 0 8px}
+.v{color:#8a8f98;font-size:13px;text-align:center}
+ul{color:#cfd3da;line-height:1.8;padding-left:20px}
+.card{background:#1a1c21;border-radius:16px;padding:18px 20px;margin-top:22px}
+small{color:#6c717a}
+</style></head><body><main>
+<h1>Gyro<span>Lab</span></h1>
+<p>Find your perfect gyro sensitivity for every scope and gun in about 3 minutes, plus 2–6 finger button layouts.</p>
+<a class="btn" href="GyroLab.apk" download>Download GyroLab for Android</a>
+<div class="v" id="v">Version 0.2</div>
+<div class="card"><ul>
+<li>Quick calibration: two sprays and you're done</li>
+<li>Live fine-tuning with floating buttons</li>
+<li>Spray video analysis</li>
+<li>2, 3, 4, 5 and 6 finger layouts, plus a finger-count finder</li>
+<li>Grip check, daily drills and shareable score cards</li>
+</ul></div>
+<div class="card"><p style="margin:0">Install: open the downloaded file and allow "Install unknown apps". The app shows a banner inside when a new version is out.</p></div>
+<p><small>GyroLab by Greyline. Only reads your phone's own sensors and screen while you calibrate; it never touches or changes the game. Not affiliated with Krafton.</small></p>
+</main>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.name})</script>
+</body></html>
