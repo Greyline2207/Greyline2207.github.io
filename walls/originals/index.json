@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "jade_karst",
+   "name": "Jade Karst",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/jade_karst_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/jade_karst_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/jade_karst_fg.png"
+  },
+  {
+   "id": "kelp_light",
+   "name": "Kelp Light",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/kelp_light_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/kelp_light_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/kelp_light_fg.png"
+  },
+  {
+   "id": "contour_drift",
+   "name": "Contour Drift",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/contour_drift_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/contour_drift.mp4"
+  },
+  {
+   "id": "firefly_meadow",
+   "name": "Firefly Meadow",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/firefly_meadow_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/firefly_meadow.mp4"
+  },
+  {
    "id": "crimson-saint-261209",
    "name": "Crimson Saint",
    "type": "premium",
@@ -23,7 +53,7 @@
   },
   {
    "id": "peaks_day_night",
-   "name": "Peaks \u00b7 Day to Night",
+   "name": "Peaks · Day to Night",
    "type": "depth",
    "thumb": "https://greyline2207.github.io/walls/originals/peaks_day_night_thumb.jpg",
    "bg": "https://greyline2207.github.io/walls/originals/peaks_day_night_bg.jpg",
@@ -37,7 +67,7 @@
   },
   {
    "id": "forest_day_night",
-   "name": "Forest Lake \u00b7 Day to Night",
+   "name": "Forest Lake · Day to Night",
    "type": "depth",
    "thumb": "https://greyline2207.github.io/walls/originals/forest_day_night_thumb.jpg",
    "bg": "https://greyline2207.github.io/walls/originals/forest_day_night_bg.jpg",
