@@ -1,6 +1,6 @@
 {
- "code": 3,
- "name": "1.2",
+ "code": 4,
+ "name": "1.3",
  "apk": "https://greyline2207.github.io/sensa/Sensa.apk",
- "notes": "Updates now arrive inside Sensa: you get a notification and a one-tap download and install. Includes golden hour planner, rig shake test, slate, teleprompter, 0–100 timer, heart rate, marble maze, tone generator, ruler, sensor recorder, widget, quick tiles and gestures."
+ "notes": "New for film and photo: camera light meter (front or back camera, spot or average), Director's viewfinder with lens matching and cinema frame lines, Cine calculators (depth of field, shutter angle and flicker, timelapse, card and data rates), and an AR sun path you see through the camera."
 }
