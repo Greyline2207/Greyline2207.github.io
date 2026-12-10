@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sensa · every sensor in your phone</title>
+<meta name="description" content="Sensa by Greyline: a premium, free Android toolkit that uses every sensor in your phone.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#09090b;color:#f2f2f5;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.aur{position:fixed;inset:-20%;z-index:-1;filter:blur(70px);opacity:.75}
+.aur i{position:absolute;border-radius:50%;animation:d 24s ease-in-out infinite alternate}
+.aur i:nth-child(1){width:55vw;height:55vw;left:5%;top:0;background:#e9c46a88}
+.aur i:nth-child(2){width:50vw;height:50vw;right:0;top:30%;background:#6d5dfc77;animation-delay:-8s}
+.aur i:nth-child(3){width:60vw;height:60vw;left:20%;bottom:-10%;background:#5eead455;animation-delay:-15s}
+@keyframes d{to{transform:translate(8vw,6vh) scale(1.15)}}
+main{max-width:600px;margin:0 auto;padding:56px 20px 40px}
+.glass{background:linear-gradient(180deg,#ffffff17,#ffffff05);border:1px solid #ffffff30;border-radius:28px;backdrop-filter:blur(30px) saturate(160%);-webkit-backdrop-filter:blur(30px) saturate(160%);box-shadow:inset 0 1px 0 #ffffff40}
+.icon{width:84px;height:84px;border-radius:24px;display:grid;place-items:center;margin-bottom:18px}
+h1{font-size:46px;letter-spacing:-1.5px;margin:0}
+.lead{color:#c9c9d1;font-size:17px;line-height:1.55;margin:10px 0 26px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:17px;border-radius:999px;text-decoration:none;font-weight:700;font-size:17px;color:#111;background:linear-gradient(180deg,#f3d48a,#e9c46a);border:1px solid #fff8;box-shadow:0 10px 40px #e9c46a40}
+.v{text-align:center;color:#9a9aa3;font-size:13px;margin:10px 0 26px}
+.card{padding:22px;margin-top:16px}
+h2{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#e9c46a;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:15px;color:#e6e6ea}
+.grid span{padding:4px 0}
+ol{margin:0;padding-left:20px;line-height:1.8;color:#d6d6dc}
+footer{color:#77777f;font-size:12px;text-align:center;margin-top:28px;line-height:1.6}
+a.back{color:#9a9aa3}
+</style></head><body>
+<div class="aur"><i></i><i></i><i></i></div>
+<main>
+<div class="icon glass"><svg width="48" height="48" viewBox="0 0 108 108"><circle cx="54" cy="54" r="30" fill="none" stroke="#e9c46a55" stroke-width="2"/><circle cx="54" cy="54" r="20" fill="none" stroke="#e9c46aaa" stroke-width="2.5"/><path d="M54 24a30 30 0 0 1 30 30" fill="none" stroke="#e9c46a" stroke-width="4" stroke-linecap="round"/><circle cx="54" cy="54" r="8" fill="#e9c46a"/></svg></div>
+<h1>Sensa</h1>
+<p class="lead">Every sensor in your phone, in one beautiful app. Light meter with ND suggestions, golden hour planner, rig shake test, slate, teleprompter, sound spectrum, GPS sky view, metal detector, heart rate, games and more. Free, no ads, nothing leaves your phone.</p>
+<a class="btn" href="Sensa.apk" download>Download for Android</a>
+<div class="v" id="v">Free · Android 9 and newer</div>
+<div class="glass card"><h2>What's new</h2><p id="notes" style="margin:0;color:#d6d6dc;line-height:1.55">Updates now arrive inside the app.</p></div>
+<div class="glass card"><h2>26 tools</h2><div class="grid">
+<span>Golden hour &amp; sun</span><span>Light meter + ND</span><span>Rig shake test</span><span>Slate &amp; sync</span>
+<span>Teleprompter</span><span>Level</span><span>Compass</span><span>Sound meter + spectrum</span>
+<span>GPS &amp; satellites</span><span>Motion lab</span><span>Metal detector</span><span>Barometer</span>
+<span>Steps</span><span>Proximity</span><span>0–100 &amp; drive score</span><span>Heart rate</span>
+<span>Marble maze</span><span>Tone gen &amp; water eject</span><span>Flashlight · SOS</span><span>Haptics lab</span>
+<span>NFC reader</span><span>Ruler</span><span>Sensor recorder (CSV)</span><span>Shake · flip · wave</span>
+<span>Battery &amp; device</span><span>All sensors</span></div></div>
+<div class="glass card"><h2>Install</h2><ol><li>Tap <b>Download for Android</b> and open <b>Sensa.apk</b>.</li><li>If asked, allow <b>Install unknown apps</b>.</li><li>Tap <b>Install</b>. Future updates pop up inside the app with one-tap install.</li></ol></div>
+<footer>Sensa by Greyline Commercial · Ahmedabad<br><a class="back" href="../">greyline2207.github.io</a></footer>
+</main>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.name+' · free · Android 9+';if(j.notes)document.getElementById('notes').textContent=j.notes})</script>
+</body></html>
