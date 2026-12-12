@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kino · write, plan, shoot, edit</title>
+<meta name="description" content="Kino by Greyline: a premium, free Android toolkit that uses every sensor in your phone.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#09090b;color:#f2f2f5;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.aur{position:fixed;inset:-20%;z-index:-1;filter:blur(70px);opacity:.75}
+.aur i{position:absolute;border-radius:50%;animation:d 24s ease-in-out infinite alternate}
+.aur i:nth-child(1){width:55vw;height:55vw;left:5%;top:0;background:#e9c46a88}
+.aur i:nth-child(2){width:50vw;height:50vw;right:0;top:30%;background:#6d5dfc77;animation-delay:-8s}
+.aur i:nth-child(3){width:60vw;height:60vw;left:20%;bottom:-10%;background:#5eead455;animation-delay:-15s}
+@keyframes d{to{transform:translate(8vw,6vh) scale(1.15)}}
+main{max-width:600px;margin:0 auto;padding:56px 20px 40px}
+.glass{background:linear-gradient(180deg,#ffffff17,#ffffff05);border:1px solid #ffffff30;border-radius:28px;backdrop-filter:blur(30px) saturate(160%);-webkit-backdrop-filter:blur(30px) saturate(160%);box-shadow:inset 0 1px 0 #ffffff40}
+.icon{width:84px;height:84px;border-radius:24px;display:grid;place-items:center;margin-bottom:18px}
+h1{font-size:46px;letter-spacing:-1.5px;margin:0}
+.lead{color:#c9c9d1;font-size:17px;line-height:1.55;margin:10px 0 26px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:17px;border-radius:999px;text-decoration:none;font-weight:700;font-size:17px;color:#111;background:linear-gradient(180deg,#f3d48a,#e9c46a);border:1px solid #fff8;box-shadow:0 10px 40px #e9c46a40}
+.v{text-align:center;color:#9a9aa3;font-size:13px;margin:10px 0 26px}
+.card{padding:22px;margin-top:16px}
+h2{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#e9c46a;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:15px;color:#e6e6ea}
+.grid span{padding:4px 0}
+ol{margin:0;padding-left:20px;line-height:1.8;color:#d6d6dc}
+footer{color:#77777f;font-size:12px;text-align:center;margin-top:28px;line-height:1.6}
+a.back{color:#9a9aa3}
+</style></head><body>
+<div class="aur"><i></i><i></i><i></i></div>
+<main>
+<div class="icon glass"><svg width="48" height="48" viewBox="0 0 108 108"><path fill="#E9C46A" d="M30,50h48v26a4,4 0,0 1,-4 4h-40a4,4 0,0 1,-4 -4z"/><path fill="#09090B" d="M36,58h36v3h-36zM36,66h24v3h-24z"/><path fill="#E9C46A" d="M29.5,44.5l46,-12.3l2.1,7.7l-46,12.3z"/><path fill="#09090B" d="M38,42.2l6,-1.6l-2,8.6l-6,1.6zM50,39l6,-1.6l-2,8.6l-6,1.6zM62,35.8l6,-1.6l-2,8.6l-6,1.6z"/></svg></div>
+<h1>Kino</h1>
+<p class="lead">The whole film studio in one app. Screenplay writer with PDF export, beat sheet, breakdown, shot list, storyboard, blocking, schedule, call sheets, budget in ₹, crew, gear, locations and signed releases. A pro camera with manual ISO, shutter, white balance, focus, zebras and framelines. Slate, teleprompter, light meter, golden hour and cine calculators. A video editor with grading, captions and music, a photo editor and frame grabs. Free, no ads, by Greyline Commercial.</p>
+<a class="btn" href="Kino.apk" download>Download for Android</a>
+<div class="v" id="v">Free · Android 9 and newer</div>
+<div class="glass card"><h2>What's new</h2><p id="notes" style="margin:0;color:#d6d6dc;line-height:1.55">Updates now arrive inside the app.</p></div>
+<div class="glass card"><h2>30 tools</h2><div class="grid">
+<span>AR sun path</span><span>Camera light meter</span><span>Director's viewfinder</span><span>Cine calculators</span><span>Rig shake test</span><span>Slate &amp; sync</span>
+<span>Teleprompter</span><span>Level</span><span>Compass</span><span>Sound meter + spectrum</span>
+<span>GPS &amp; satellites</span><span>Motion lab</span><span>Metal detector</span><span>Barometer</span>
+<span>Steps</span><span>Proximity</span><span>0–100 &amp; drive score</span><span>Heart rate</span>
+<span>Marble maze</span><span>Tone gen &amp; water eject</span><span>Flashlight · SOS</span><span>Haptics lab</span>
+<span>NFC reader</span><span>Ruler</span><span>Sensor recorder (CSV)</span><span>Shake · flip · wave</span>
+<span>Battery &amp; device</span><span>All sensors</span></div></div>
+<div class="glass card"><h2>Install</h2><ol><li>Tap <b>Download for Android</b> and open <b>Kino.apk</b>.</li><li>If asked, allow <b>Install unknown apps</b>.</li><li>Tap <b>Install</b>. Future updates pop up inside the app with one-tap install.</li></ol></div>
+<footer>Kino by Greyline Commercial · Ahmedabad<br><a class="back" href="../">greyline2207.github.io</a></footer>
+</main>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.name+' · free · Android 9+';if(j.notes)document.getElementById('notes').textContent=j.notes})</script>
+</body></html>
