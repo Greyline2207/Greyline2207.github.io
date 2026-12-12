@@ -1,6 +1,6 @@
 {
- "code": 1,
- "name": "1.0",
+ "code": 2,
+ "name": "1.1",
  "apk": "https://greyline2207.github.io/kino/Kino.apk",
- "notes": "First release: write, plan, shoot and edit in one app."
+ "notes": "All-new design with a Studio dashboard and tab bar. Camera: false colour, focus peaking, anamorphic de-squeeze, flat profile, A/B rack focus. Editor: timed subtitles with SRT export, .cube LUTs, AI voiceover in English/Hindi/Gujarati, voice and music volume. Final Draft import, scene numbers, project backup, photo watermark."
 }
