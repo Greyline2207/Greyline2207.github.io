@@ -1,6 +1,41 @@
 {
  "items": [
   {
+   "id": "sapphire-knight-261213",
+   "name": "Sapphire Knight",
+   "type": "premium",
+   "thumb": "https://greyline2207.github.io/walls/originals/premium/sapphire-knight-261213_thumb.jpg",
+   "full": "https://greyline2207.github.io/walls/originals/premium/sapphire-knight-261213.jpg"
+  },
+  {
+   "id": "rose-queen-261213",
+   "name": "Rose Queen",
+   "type": "premium",
+   "thumb": "https://greyline2207.github.io/walls/originals/premium/rose-queen-261213_thumb.jpg",
+   "full": "https://greyline2207.github.io/walls/originals/premium/rose-queen-261213.jpg"
+  },
+  {
+   "id": "starlit-sorrow-261213",
+   "name": "Starlit Sorrow",
+   "type": "premium",
+   "thumb": "https://greyline2207.github.io/walls/originals/premium/starlit-sorrow-261213_thumb.jpg",
+   "full": "https://greyline2207.github.io/walls/originals/premium/starlit-sorrow-261213.jpg"
+  },
+  {
+   "id": "obsidian-empress-261213",
+   "name": "Obsidian Empress",
+   "type": "premium",
+   "thumb": "https://greyline2207.github.io/walls/originals/premium/obsidian-empress-261213_thumb.jpg",
+   "full": "https://greyline2207.github.io/walls/originals/premium/obsidian-empress-261213.jpg"
+  },
+  {
+   "id": "crimson-prayer-261213",
+   "name": "Crimson Prayer",
+   "type": "premium",
+   "thumb": "https://greyline2207.github.io/walls/originals/premium/crimson-prayer-261213_thumb.jpg",
+   "full": "https://greyline2207.github.io/walls/originals/premium/crimson-prayer-261213.jpg"
+  },
+  {
    "id": "jade_karst",
    "name": "Jade Karst",
    "type": "depth",
@@ -53,7 +88,7 @@
   },
   {
    "id": "peaks_day_night",
-   "name": "Peaks · Day to Night",
+   "name": "Peaks \u00b7 Day to Night",
    "type": "depth",
    "thumb": "https://greyline2207.github.io/walls/originals/peaks_day_night_thumb.jpg",
    "bg": "https://greyline2207.github.io/walls/originals/peaks_day_night_bg.jpg",
@@ -67,7 +102,7 @@
   },
   {
    "id": "forest_day_night",
-   "name": "Forest Lake · Day to Night",
+   "name": "Forest Lake \u00b7 Day to Night",
    "type": "depth",
    "thumb": "https://greyline2207.github.io/walls/originals/forest_day_night_thumb.jpg",
    "bg": "https://greyline2207.github.io/walls/originals/forest_day_night_bg.jpg",
