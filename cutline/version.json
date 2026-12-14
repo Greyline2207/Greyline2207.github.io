@@ -1,6 +1,6 @@
 {
- "code": 1,
- "name": "1.0",
+ "code": 2,
+ "name": "1.1",
  "apk": "https://greyline2207.github.io/cutline/Cutline.apk",
- "notes": "First release: 12 reel styles, 12 text styles including behind-the-subject, 12 transitions, beat sync, music, 1080p export."
+ "notes": "Clips first, the app decides the shot order, cuts land on the music's beats, in-app beats + free music library, My reels gallery, 22 transitions."
 }
