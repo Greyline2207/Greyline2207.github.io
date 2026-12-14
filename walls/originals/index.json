@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "larch_valley",
+   "name": "Larch Valley",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/larch_valley_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/larch_valley_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/larch_valley_fg.png"
+  },
+  {
+   "id": "basalt_coast",
+   "name": "Basalt Coast",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/basalt_coast_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/basalt_coast_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/basalt_coast_fg.png"
+  },
+  {
+   "id": "caustic_pool",
+   "name": "Caustic Pool",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/caustic_pool_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/caustic_pool.mp4"
+  },
+  {
+   "id": "paper_tide",
+   "name": "Paper Tide",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/paper_tide_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/paper_tide.mp4"
+  },
+  {
    "id": "emerald-queen-261214",
    "name": "Emerald Queen",
    "type": "premium",
@@ -116,7 +146,7 @@
   },
   {
    "id": "peaks_day_night",
-   "name": "Peaks \u00b7 Day to Night",
+   "name": "Peaks · Day to Night",
    "type": "depth",
    "thumb": "https://greyline2207.github.io/walls/originals/peaks_day_night_thumb.jpg",
    "bg": "https://greyline2207.github.io/walls/originals/peaks_day_night_bg.jpg",
@@ -130,7 +160,7 @@
   },
   {
    "id": "forest_day_night",
-   "name": "Forest Lake \u00b7 Day to Night",
+   "name": "Forest Lake · Day to Night",
    "type": "depth",
    "thumb": "https://greyline2207.github.io/walls/originals/forest_day_night_thumb.jpg",
    "bg": "https://greyline2207.github.io/walls/originals/forest_day_night_bg.jpg",
