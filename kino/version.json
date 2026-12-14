@@ -1,6 +1,6 @@
 {
- "code": 3,
- "name": "1.2",
+ "code": 4,
+ "name": "1.3",
  "apk": "https://greyline2207.github.io/kino/Kino.apk",
- "notes": "Import a PDF: client briefs, scripts, quotations and call sheets (even scanned ones) are read on your phone and organised into a project — script, shots, budget, people, shoot days, locations, gear and notes. App is also 35% smaller."
+ "notes": "The Studio dashboard now shows what's in your project — scenes, shots, crew and gear counts — and lists planned shoot days even when the dates are in the past, so imported PDFs show up right away."
 }
