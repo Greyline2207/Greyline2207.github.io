@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "ice_hollow",
+   "name": "Ice Hollow",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/ice_hollow_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/ice_hollow_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/ice_hollow_fg.png"
+  },
+  {
+   "id": "poppy_hill",
+   "name": "Poppy Hill",
+   "type": "depth",
+   "thumb": "https://greyline2207.github.io/walls/originals/poppy_hill_thumb.jpg",
+   "bg": "https://greyline2207.github.io/walls/originals/poppy_hill_bg.jpg",
+   "fg": "https://greyline2207.github.io/walls/originals/poppy_hill_fg.png"
+  },
+  {
+   "id": "birch_snowfall",
+   "name": "Birch Snowfall",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/birch_snowfall_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/birch_snowfall.mp4"
+  },
+  {
+   "id": "pearl_silk",
+   "name": "Pearl Silk",
+   "type": "loop",
+   "thumb": "https://greyline2207.github.io/walls/originals/pearl_silk_thumb.jpg",
+   "video": "https://greyline2207.github.io/walls/originals/pearl_silk.mp4"
+  },
+  {
    "id": "larch_valley",
    "name": "Larch Valley",
    "type": "depth",
