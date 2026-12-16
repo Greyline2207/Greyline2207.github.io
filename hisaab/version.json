@@ -1,6 +1,6 @@
 {
- "code": 2,
- "name": "1.1",
+ "code": 3,
+ "name": "1.2",
  "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
- "notes": "Fixed: forms now move up above the keyboard, and the top bar no longer sits under the phone's status bar."
+ "notes": "New: Home expenses. Log household spending separately from business, with its own monthly total, filter and category split."
 }
