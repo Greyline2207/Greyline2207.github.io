@@ -1,6 +1,6 @@
 {
- "code": 3,
- "name": "1.2",
+ "code": 4,
+ "name": "1.3",
  "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
- "notes": "New: Home expenses. Log household spending separately from business, with its own monthly total, filter and category split."
+ "notes": "Home expenses (separate from business, own monthly total and filter). Update checks are now more reliable, plus a Check for updates button under Backup."
 }
