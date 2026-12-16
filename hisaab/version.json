@@ -1,0 +1,6 @@
+{
+ "code": 1,
+ "name": "1.0",
+ "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
+ "notes": "First release: income and expense entries, client payment tracking with amount left, WhatsApp reminders, backup and CSV export."
+}

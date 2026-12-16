@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hisaab · money and client payments tracker</title>
+<meta name="description" content="Hisaab by Greyline: track income, expenses and how much each client still owes. Free for Android.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#09090b;color:#f2f2f5;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.aur{position:fixed;inset:-20%;z-index:-1;filter:blur(70px);opacity:.75}
+.aur i{position:absolute;border-radius:50%;animation:d 24s ease-in-out infinite alternate}
+.aur i:nth-child(1){width:55vw;height:55vw;left:5%;top:0;background:#3ddc9788}
+.aur i:nth-child(2){width:50vw;height:50vw;right:0;top:30%;background:#6d5dfc77;animation-delay:-8s}
+.aur i:nth-child(3){width:60vw;height:60vw;left:20%;bottom:-10%;background:#5eead455;animation-delay:-15s}
+@keyframes d{to{transform:translate(8vw,6vh) scale(1.15)}}
+main{max-width:600px;margin:0 auto;padding:56px 20px 40px}
+.glass{background:linear-gradient(180deg,#ffffff17,#ffffff05);border:1px solid #ffffff30;border-radius:28px;backdrop-filter:blur(30px) saturate(160%);-webkit-backdrop-filter:blur(30px) saturate(160%);box-shadow:inset 0 1px 0 #ffffff40}
+.icon{width:84px;height:84px;border-radius:24px;display:grid;place-items:center;margin-bottom:18px}
+h1{font-size:46px;letter-spacing:-1.5px;margin:0}
+.lead{color:#c9c9d1;font-size:17px;line-height:1.55;margin:10px 0 26px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:17px;border-radius:999px;text-decoration:none;font-weight:700;font-size:17px;color:#111;background:linear-gradient(180deg,#b8f5d0,#3ddc97);border:1px solid #fff8;box-shadow:0 10px 40px #3ddc9740}
+.v{text-align:center;color:#9a9aa3;font-size:13px;margin:10px 0 26px}
+.card{padding:22px;margin-top:16px}
+h2{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#3ddc97;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:15px;color:#e6e6ea}
+.grid span{padding:4px 0}
+ol{margin:0;padding-left:20px;line-height:1.8;color:#d6d6dc}
+footer{color:#77777f;font-size:12px;text-align:center;margin-top:28px;line-height:1.6}
+a.back{color:#9a9aa3}
+</style></head><body>
+<div class="aur"><i></i><i></i><i></i></div>
+<main>
+<div class="icon glass"><svg width="48" height="48" viewBox="0 0 108 108"><path fill="#B8F5D0" d="M38,30h32a6,6 0,0 1,6 6v36a6,6 0,0 1,-6 6h-32a6,6 0,0 1,-6 -6v-36a6,6 0,0 1,6 -6z"/><path fill="#09090B" d="M44,40h20v3.5h-20zM44,47h20v3.5h-20zM52,40c5,0 7,2.5 7,5.25s-2,5.25 -7,5.25h-2l12,15h-4.8l-12,-15v-3.5h6.8c2.4,0 3.5,-0.8 3.5,-1.75s-1.1,-1.75 -3.5,-1.75z"/></svg></div>
+<h1>Hisaab</h1>
+<p class="lead">Your business money in one place. Add income and expenses by hand, see your balance and this month's totals, and track every client's dues: set what they owe, record each part payment and Hisaab shows exactly how much is left. Free, no ads, works offline, by Greyline Commercial.</p>
+<a class="btn" href="Hisaab.apk" download>Download for Android</a>
+<div class="v" id="v">Free · Android 8 and newer</div>
+<div class="glass card"><h2>What's new</h2><p id="notes" style="margin:0;color:#d6d6dc;line-height:1.55">Updates now arrive inside the app.</p></div>
+<div class="glass card"><h2>Features</h2><div class="grid">
+<span>Income &amp; expense entries</span><span>Delete with undo</span><span>Net balance</span><span>Monthly in / out</span>
+<span>Client dues &amp; part payments</span><span>Amount left, auto</span><span>Payment history</span><span>Overdue alerts</span>
+<span>WhatsApp reminders</span><span>Spending by category</span><span>Backup &amp; restore</span><span>CSV export for Excel</span></div></div>
+<div class="glass card"><h2>Install</h2><ol><li>Tap <b>Download for Android</b> and open <b>Hisaab.apk</b>.</li><li>If asked, allow <b>Install unknown apps</b>.</li><li>Tap <b>Install</b>. Future updates pop up inside the app with one-tap install.</li></ol></div>
+<footer>Hisaab by Greyline Commercial · Ahmedabad<br><a class="back" href="../">greyline2207.github.io</a></footer>
+</main>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.name+' · free · Android 9+';if(j.notes)document.getElementById('notes').textContent=j.notes})</script>
+</body></html>
