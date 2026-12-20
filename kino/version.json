@@ -1,6 +1,6 @@
 {
- "code": 4,
- "name": "1.3",
+ "code": 5,
+ "name": "2.0",
  "apk": "https://greyline2207.github.io/kino/Kino.apk",
- "notes": "The Studio dashboard now shows what's in your project — scenes, shots, crew and gear counts — and lists planned shoot days even when the dates are in the past, so imported PDFs show up right away."
+ "notes": "Kino 2.0 — rebuilt. Home shows only your projects and New project. Build it yourself, or upload any PDF (even messy) and AI writes proper scenes, dialogue, shots, cutaways and lighting for your film type. New step-by-step shot designer with live 3D preview: shot size, 100+ cameras, 70+ lens sets, angles, movements with speed, and a drag-to-place lighting designer. Storyboard PDF export."
 }
