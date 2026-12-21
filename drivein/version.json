@@ -1,6 +1,6 @@
 {
- "code": 1,
- "name": "1.0",
+ "code": 2,
+ "name": "1.1",
  "apk": "https://greyline2207.github.io/drivein/DriveIn.apk",
- "notes": "First release: your Google Drive folders as shows, streaming player that remembers where you stopped, and hidden folders behind your phone lock."
+ "notes": "Previews: when Google doesn't hand over a picture, the app now makes one from the video or photo itself."
 }
