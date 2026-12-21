@@ -1,6 +1,6 @@
 {
- "code": 3,
- "name": "1.2",
+ "code": 4,
+ "name": "1.3",
  "apk": "https://greyline2207.github.io/drivein/DriveIn.apk",
- "notes": "Fixed: preview pictures now show. New: moving previews play on the video in the middle of the screen as you scroll. You can turn them off in Settings."
+ "notes": "New look and feel: frosted glass buttons and menu bar, posters that open into their folder, smoother scrolling and softer moving previews."
 }
