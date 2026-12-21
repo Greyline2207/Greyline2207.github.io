@@ -1,6 +1,6 @@
 {
- "code": 2,
- "name": "1.1",
+ "code": 3,
+ "name": "1.2",
  "apk": "https://greyline2207.github.io/drivein/DriveIn.apk",
- "notes": "Previews: when Google doesn't hand over a picture, the app now makes one from the video or photo itself."
+ "notes": "Fixed: preview pictures now show. New: moving previews play on the video in the middle of the screen as you scroll. You can turn them off in Settings."
 }
