@@ -1,6 +1,6 @@
 {
- "code": 4,
- "name": "1.3",
+ "code": 5,
+ "name": "1.4",
  "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
- "notes": "Home expenses (separate from business, own monthly total and filter). Update checks are now more reliable, plus a Check for updates button under Backup."
+ "notes": "New: UPI payments are caught automatically from bank SMS and GPay/PhonePe/Paytm. Open the app and swipe each card: right Home, left EMI, up Personal, down Income. Plus EMI and Personal types, client auto-match and auto-sort."
 }
