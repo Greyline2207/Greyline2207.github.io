@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drive-In · your Google Drive as a streaming app</title>
+<meta name="description" content="Drive-In by Greyline turns your Google Drive folders into shows you can stream on Android. Free.">
+<style>
+@font-face{font-family:Marquee;src:url(display.woff2);font-weight:800}
+@font-face{font-family:Sans;src:url(sans.woff2);font-weight:400 700}
+*{box-sizing:border-box;margin:0}
+body{background:#1b2130;color:#f1eee7;font:400 17px/28px Sans,system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:48px 24px 40px}
+.hero{display:grid;gap:32px;align-items:center}
+h1{font:800 clamp(72px,20vw,128px)/.9 Marquee,sans-serif;text-transform:uppercase}
+.lead{margin:16px 0 24px;color:#cfd0d2;max-width:36ch}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;max-width:360px;border-radius:12px;background:#f2c14e;color:#17130a;font-weight:600;text-decoration:none}
+.btn:hover{background:#f6cd6c}
+a:focus-visible{outline:3px solid #f1eee7;outline-offset:3px}
+.v,footer{color:#b4b1aa;font-size:14px;line-height:20px}
+.v{margin-top:12px}
+.hero img{width:100%;height:auto;border-radius:16px;display:block}
+.cols{display:grid;gap:40px;margin-top:56px}
+h2{font-weight:600;font-size:20px;margin-bottom:12px}
+ul,ol{padding-left:20px;color:#dcd9d2}li{padding:2px 0}
+.note{margin-top:16px;color:#cfd0d2;font-size:15px;line-height:24px}
+footer{margin-top:56px}footer a{color:inherit}
+@media(min-width:800px){.hero{grid-template-columns:1fr 1.1fr}.cols{grid-template-columns:1fr 1fr 1fr}}
+</style></head><body><main>
+<section class="hero"><div><h1>Drive-In</h1>
+<p class="lead">Your Google Drive on the big screen. Folders become shows, and what's inside plays like episodes.</p>
+<a class="btn" href="DriveIn.apk" download>Download for Android</a><p class="v" id="v">Free, Android 8 and newer</p></div>
+<img src="scene.svg" width="400" height="454" alt="Cars parked at a drive-in cinema, facing a bright screen"></section>
+<section class="cols">
+<div><h2>What it does</h2><ul><li>Streams videos without downloading them first</li><li>Remembers where you stopped and plays the next one</li><li>Shows photos, audio and files too</li><li>Hides any folder behind your phone lock</li><li>Reads your Drive, never changes it</li></ul></div>
+<div><h2>Install</h2><ol><li>Download and open DriveIn.apk</li><li>Allow installing unknown apps if asked</li><li>Tap Install. New versions show up inside the app</li></ol><p class="note">Google sign-in is still being switched on, so connecting a Drive won't work just yet.</p></div>
+<div><h2>What's new</h2><p id="notes" style="color:#dcd9d2">First release</p></div>
+</section>
+<footer>Drive-In by Greyline Commercial, Ahmedabad. Not connected with Google. <a href="../">greyline2207.github.io</a></footer>
+</main>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.name+', free, Android 8 and newer';if(j.notes)document.getElementById('notes').textContent=j.notes}).catch(()=>{})</script>
+</body></html>
