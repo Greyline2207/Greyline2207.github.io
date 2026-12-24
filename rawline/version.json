@@ -1,6 +1,6 @@
 {
- "code": 5,
- "name": "1.4",
+ "code": 6,
+ "name": "1.5",
  "apk": "https://greyline2207.github.io/rawline/Rawline.apk",
- "notes": "Cine lens set from 14 to 180 mm, an iris in T-stops that glides and blurs the background behind people, anamorphic glass with oval bokeh and blue flares, a vintage look, 2.39:1 scope recording, and 12 cinematic LUTs, from Orange Teal to Noir."
+ "notes": "Removed the simulated anamorphic and vintage looks. Added support for a real clip-on anamorphic lens: choose its squeeze and record the finished wide picture. The simulated iris is now clearly labelled, and is off unless you turn it on."
 }
