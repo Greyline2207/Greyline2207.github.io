@@ -1,6 +1,6 @@
 {
- "code": 3,
- "name": "1.2",
+ "code": 4,
+ "name": "1.3",
  "apk": "https://greyline2207.github.io/rawline/Rawline.apk",
- "notes": "New: AF-S and AF-C autofocus with Eye AF and tap to focus, S&Q with its own shooting and playback fps, S-Log3 or Normal recording, open gate 4:3, Active SteadyShot, white balance from a grey card, and more ways to reach 10-bit."
+ "notes": "Fixes the camera stopping with error 4: the app now restarts the camera by itself, remembers setups that crash this phone and picks a stable one, 10-bit first. Changing the look, bit rate or LUT no longer restarts the camera."
 }
