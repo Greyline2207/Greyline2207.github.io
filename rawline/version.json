@@ -1,6 +1,6 @@
 {
- "code": 4,
- "name": "1.3",
+ "code": 5,
+ "name": "1.4",
  "apk": "https://greyline2207.github.io/rawline/Rawline.apk",
- "notes": "Fixes the camera stopping with error 4: the app now restarts the camera by itself, remembers setups that crash this phone and picks a stable one, 10-bit first. Changing the look, bit rate or LUT no longer restarts the camera."
+ "notes": "Cine lens set from 14 to 180 mm, an iris in T-stops that glides and blurs the background behind people, anamorphic glass with oval bokeh and blue flares, a vintage look, 2.39:1 scope recording, and 12 cinematic LUTs, from Orange Teal to Noir."
 }
