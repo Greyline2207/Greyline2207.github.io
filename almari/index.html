@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Almari · AI wardrobe app for Android</title>
+<meta name="description" content="Almari by Greyline: add photos of your clothes, get outfits for any occasion, and know what to buy next. Free for Android.">
+<style>
+@font-face{font-family:Mukta;font-weight:400;src:url(mukta-latin-400-normal.woff2)}@font-face{font-family:Mukta;font-weight:700;src:url(mukta-latin-700-normal.woff2)}@font-face{font-family:Rozha;src:url(rozha-one-latin-400-normal.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#6b1238;color:#fff;font:17px/1.55 Mukta,system-ui,sans-serif}
+.w{max-width:680px;margin:0 auto;padding:0 20px}h1,h2{font-family:Rozha,Georgia,serif;font-weight:400;line-height:1.08;margin:0}h1{font-size:52px;padding-top:36px}h2{font-size:28px;margin-bottom:12px}
+p{margin:12px 0}.rail{position:relative;background:#4a0a26;height:230px;margin:24px 0;overflow:hidden}.rail::before{content:"";position:absolute;inset:24px 0 auto;height:8px;background:linear-gradient(#f3dfe6,#a98391)}.rail svg{position:relative;display:block;width:100%;height:100%;max-width:680px;margin:auto}
+.btn{display:block;text-align:center;background:#ffb21a;color:#2b0817;font-weight:700;font-size:19px;padding:15px;border-radius:12px;text-decoration:none}
+.low{background:#fff;color:#2b0817;margin-top:36px;padding:36px 0 48px}ul,ol{margin:0 0 32px;padding-left:22px}li{margin:6px 0}a{color:inherit}
+</style></head><body>
+<div class="w"><h1>Almari</h1><p>Add photos of your clothes. Almari puts outfits together from what you own, and tells you what is worth buying next.</p></div>
+<div class="rail"><svg viewBox="0 0 400 214" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Clothes hanging on a wardrobe rail">
+      <g fill="none" stroke="#f3dfe6" stroke-width="3" stroke-linecap="round"><path d="M75 30v-9a6 6 0 1 1 6 6M75 30L38 54M75 30l37 24"/><path d="M200 30v-9a6 6 0 1 1 6 6M200 30l-37 24M200 30l37 24"/><path d="M322 30v-9a6 6 0 1 1 6 6M322 30l-34 20h68z"/></g>
+      <path fill="#ffb21a" d="M60 42q15 14 30 0l26 12 14 42-20 7-6-16v82H46V87l-6 16-20-7 14-42z"/><path fill="#d98a00" d="M90 42l26 12 14 42-20 7-6-16v82H88z"/>
+      <path fill="#f7c9d8" d="M184 42l16 20 16-20 26 12 14 60-20 5-6-26v106h-60V93l-6 26-20-5 14-60z"/><path fill="#dd9ab1" d="M216 42l26 12 14 60-20 5-6-26v106h-28V62z"/><g fill="#6b1238"><circle cx="196" cy="82" r="2.5"/><circle cx="196" cy="102" r="2.5"/><circle cx="196" cy="122" r="2.5"/></g>
+      <path fill="#5c7fc0" d="M290 51h64l8 163h-32l-8-112-8 112h-32z"/><path fill="#3d5c97" d="M322 51h32l8 163h-32l-8-112z"/><path stroke="#fff" stroke-opacity=".6" stroke-width="2" d="M290 60h64"/>
+    </svg></div>
+<div class="w"><a class="btn" href="Almari.apk" download>Download for Android</a><p id="v">Free, for Android 9 and newer</p></div>
+<div class="low"><div class="w">
+<h2>What it does</h2><ul><li>Names and sorts your clothes from photos. One mirror photo can add a full outfit.</li><li>Suggests outfits for the occasion and the weather, using only your clothes.</li><li>Finds the gaps in your wardrobe, with prices in rupees and links to Myntra, Ajio and Amazon.</li><li>Share a photo from any shopping app and it tells you to buy it or skip it.</li><li>Keeps track of what you wore and what is in the wash.</li></ul>
+<h2>Install</h2><ol><li>Tap Download for Android and open Almari.apk.</li><li>If asked, allow installing from this source, then tap Install.</li><li>In the app, add your free Google Gemini key. The app shows you how.</li></ol>
+<h2>What's new</h2><p id="notes"></p>
+<p>Your clothes are kept on your phone. Photos you ask about are sent to Google Gemini with your own key.</p>
+<p>By Greyline Commercial, Ahmedabad. <a href="../">greyline2207.github.io</a></p>
+</div></div>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.name+', free, for Android 9 and newer';document.getElementById('notes').textContent=j.notes})</script>
+</body></html>
