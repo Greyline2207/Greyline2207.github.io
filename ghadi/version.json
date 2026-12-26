@@ -1,7 +1,7 @@
 {
- "code": 2,
- "name": "1.1",
+ "code": 3,
+ "name": "1.2",
  "apk": "https://greyline2207.github.io/ghadi/Ghadi.apk",
  "apkFull": "https://greyline2207.github.io/ghadi/Ghadi-full.apk",
- "notes": "New: heart rate, blood oxygen, sleep and workouts. Shot list on your wrist, calendar, golden hour and water reminders, watch alarms, video and timelapse from the watch, and updates inside the app."
+ "notes": "New: Check my watch, on the Watch tab. It reads which face format your watch takes, the first step to GIF and video faces."
 }
