@@ -1,6 +1,6 @@
 {
- "code": 5,
- "name": "1.4",
+ "code": 6,
+ "name": "1.5",
  "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
- "notes": "New: UPI payments are caught automatically from bank SMS and GPay/PhonePe/Paytm. Open the app and swipe each card: right Home, left EMI, up Personal, down Income. Plus EMI and Personal types, client auto-match and auto-sort."
+ "notes": "Faster and steadier: smaller app, crash reports you can send to Greyline in one tap, and behind-the-scenes fixes."
 }

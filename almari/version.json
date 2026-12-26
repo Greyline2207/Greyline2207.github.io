@@ -1,6 +1,6 @@
 {
- "code": 1,
- "name": "1.0",
+ "code": 2,
+ "name": "1.1",
  "apk": "https://greyline2207.github.io/almari/Almari.apk",
- "notes": "First version: add clothes from photos, get outfits, find what to buy next, and check an item before you buy it."
+ "notes": "Faster and steadier: smaller app, crash reports you can send to Greyline in one tap, and behind-the-scenes fixes."
 }

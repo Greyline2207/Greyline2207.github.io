@@ -1,6 +1,6 @@
 {
- "code": 6,
- "name": "2.1",
+ "code": 7,
+ "name": "2.2",
  "apk": "https://greyline2207.github.io/kino/Kino.apk",
- "notes": "Simpler and faster: the shot designer is now one screen, and AI projects generate much quicker."
+ "notes": "Faster and steadier: smaller app, crash reports you can send to Greyline in one tap, and behind-the-scenes fixes."
 }

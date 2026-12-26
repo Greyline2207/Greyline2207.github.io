@@ -1,6 +1,6 @@
 {
- "code": 5,
- "name": "0.5",
+ "code": 6,
+ "name": "0.5.1",
  "url": "https://greyline2207.github.io/gyro/",
- "notes": "New coach: gun groups (test one gun, all similar guns covered), settings from screenshots, scope check, Camera and ADS tests, smart 2\u20138 finger layouts with a 30-second play test."
+ "notes": "Faster and steadier: smaller app, crash reports you can send to Greyline in one tap, and behind-the-scenes fixes."
 }

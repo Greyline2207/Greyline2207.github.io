@@ -1,6 +1,6 @@
 {
- "code": 2,
- "name": "1.1",
+ "code": 3,
+ "name": "1.2",
  "apk": "https://greyline2207.github.io/cutline/Cutline.apk",
- "notes": "Clips first, the app decides the shot order, cuts land on the music's beats, in-app beats + free music library, My reels gallery, 22 transitions."
+ "notes": "Faster and steadier: smaller app, crash reports you can send to Greyline in one tap, and behind-the-scenes fixes."
 }
