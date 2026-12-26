@@ -1,7 +1,7 @@
 {
- "code": 3,
- "name": "1.2",
+ "code": 4,
+ "name": "1.3",
  "apk": "https://greyline2207.github.io/ghadi/Ghadi.apk",
  "apkFull": "https://greyline2207.github.io/ghadi/Ghadi-full.apk",
- "notes": "New: Check my watch, on the Watch tab. It reads which face format your watch takes, the first step to GIF and video faces."
+ "notes": "New: the Faces tab. Turn a GIF, video or photo into your own watch face, pick the clock style and colour, and send it to the watch."
 }
