@@ -1,6 +1,6 @@
 {
- "code": 9,
- "name": "1.8",
+ "code": 10,
+ "name": "1.9",
  "apk": "https://greyline2207.github.io/rawline/Rawline.apk",
- "notes": "New in-app gallery: watch S-Log3 clips with your LUT, step frame by frame, view RAW stills, share and delete. New High ISO NR setting High averages real frames to cut grain in video, best on steady shots. The ISO dial now tells you where the sensor's real gain ends."
+ "notes": "Rawline now also opens on the iQOO 13, as a first version. It looks for the phone's other lenses, drops any the phone keeps closed, and carries video ISO past the sensor's own range up to 3200. On the Pixel 11 nothing changes in the picture."
 }
