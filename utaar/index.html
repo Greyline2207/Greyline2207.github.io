@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Utaar · save videos in the highest quality</title>
+<meta name="description" content="Utaar by Greyline: paste or share a video link and it saves to your phone in the highest quality. Free for Android.">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#FFD21F;color:#141414;font:17px/1.55 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:600px;margin:0 auto;padding:56px 20px 40px}
+h1{font-size:64px;font-weight:900;letter-spacing:-2.5px;line-height:1}
+.lead{font-size:20px;margin:16px 0 28px}
+.btn{display:block;text-align:center;padding:20px;border-radius:16px;text-decoration:none;font-weight:800;font-size:20px;color:#FFD21F;background:#141414}
+.v{font-size:14px;margin:12px 0 36px}
+section{background:#fff;border-radius:16px;padding:22px;margin-top:12px}
+h2{font-size:20px;font-weight:800;margin-bottom:8px}
+ol,ul{padding-left:20px}li{margin:4px 0}
+footer{font-size:14px;margin-top:28px}a{color:inherit}
+</style></head><body><main>
+<h1>Utaar</h1>
+<p class="lead">Paste a video link, or share it from Instagram or YouTube, and it saves to your phone in the highest quality the site offers.</p>
+<a class="btn" href="Utaar.apk" download>Download for Android</a>
+<p class="v" id="v">Free · Android 10 and newer</p>
+<section><h2>What's new</h2><p id="notes"></p></section>
+<section><h2>What it does</h2><ul>
+<li>Saves the best picture and sound, joined into one file</li>
+<li>For editing: H.264 files that open in Premiere Pro</li>
+<li>Audio only, as M4A</li>
+<li>Built-in gallery, sorted by the app each video came from</li>
+<li>Keeps downloading when you leave the app</li></ul></section>
+<section><h2>Install</h2><ol><li>Tap <b>Download for Android</b> and open <b>Utaar.apk</b>.</li><li>If asked, allow <b>Install unknown apps</b>.</li><li>Tap <b>Install</b>. Later updates pop up inside the app.</li></ol></section>
+<footer>Public videos only; private and copy-protected ones can't be saved. Save only videos you own or have permission to use.<br><br>Built with <a href="https://github.com/yausername/youtubedl-android">youtubedl-android</a>, <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> and <a href="https://ffmpeg.org">FFmpeg</a>.<br>Utaar by Greyline Commercial, Ahmedabad · <a href="../">greyline2207.github.io</a></footer>
+</main>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='Version '+j.name+' · Free · Android 10 and newer';document.getElementById('notes').textContent=j.notes})</script>
+</body></html>
