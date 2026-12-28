@@ -1,6 +1,6 @@
 {
- "code": 6,
- "name": "1.5",
+ "code": 8,
+ "name": "1.7",
  "apk": "https://greyline2207.github.io/rawline/Rawline.apk",
- "notes": "Removed the simulated anamorphic and vintage looks. Added support for a real clip-on anamorphic lens: choose its squeeze and record the finished wide picture. The simulated iris is now clearly labelled, and is off unless you turn it on."
+ "notes": "Works on the freezing viewfinder: the app now asks the camera for the exact frame rate you set, notices dropped frames, and moves to a smoother setup by itself, never during a take. It tells you when size or bit depth changes. Taps beside the picture no longer move the focus box. If the app ever crashes, it offers to send a report."
 }
