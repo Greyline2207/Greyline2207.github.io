@@ -1,6 +1,6 @@
 {
- "code": 7,
- "name": "2.0",
+ "code": 8,
+ "name": "2.1",
  "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
- "notes": "Hisaab is now Finance Tracker: native app with an iPhone-style glass design. Accounts, cards, transfers, investments and SIPs, budgets, goals, debts and EMIs, net worth, profiles and any currency. Your data and the UPI swipe sorter come along."
+ "notes": "Logo animation at launch, cards and numbers that animate, add screen no longer cut off. UPI payments only (no more bank summary messages as income), payee names filled in, Misc and Category buttons in the sorter, many more categories."
 }
