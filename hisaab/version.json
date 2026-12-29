@@ -1,6 +1,6 @@
 {
- "code": 9,
- "name": "2.2",
+ "code": 10,
+ "name": "2.3",
  "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
- "notes": "Add and edit sheets now stay below the status bar and above the keyboard. Plus: logo animation, animated screens, UPI-only capture, payee names, Misc and Category in the sorter, more categories."
+ "notes": "Every pop-up sheet now fits between the status bar, navigation bar and keyboard, so buttons are always visible."
 }
