@@ -1,11 +1,11 @@
 {
- "version": "0.1.0",
- "notes": "First release: Command Center, Card Vault, PC Doctor and TV Deck",
- "pub_date": "2026-12-29T05:46:54Z",
+ "version": "0.1.1",
+ "notes": "New: Universe Explorer. Fly from Earth to the planets and 8,920 real stars",
+ "pub_date": "2026-12-29T06:13:21Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHNqRmUyRGFhWjlKbTN2SGEzZ1JwNlREOTNvaHpnWDUvNVE4K2VxQXYzT1B4b1NkQmhKTDh5K1g1aGRvcnZGcHFnMVVLQ3JKVklWdks2QlNURFN2WnZVLzFnNmk5dWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIyOTgyCWZpbGU6R3JleWxpbmUgQ29tbWFuZCBDZW50ZXJfMC4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wClV4K2VncCtXZXl2aGc2UUpYeUVPYWxsOWU2REwxNHpxNmtvUExWZmtqdlVpWFJFaTdSQW1HNjVFTTZublJHZGRwdVFjY2hjMCtoWG8zT0dDdzZJWUFBPT0K",
-   "url": "https://greyline2207.github.io/pc/Greyline-PC-Setup.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHNqRmUyRGFhWjhOb01PZ3kwSnNQMWJ1cTN0VjRXYmk0dnpJTmVWRDJXNW4vblozMVQ4UThjZjc5bjNlSmEyT1RKMGZpOHdBUy8raUVvaVJqQnIvcUJiQnpzbWpQQ2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIzOTczCWZpbGU6R3JleWxpbmUgQ29tbWFuZCBDZW50ZXJfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xCnpuSTdmOVVsSlpkc0x0SzJmS2ZWc1EwRXFwL2puMTBTenpFQUFlUVBzN1JRRWdRQUhnL3dhcjFnc05xcXZhcXZkOU8wd0U0SmptQTR3alRGR2J6YUJnPT0K",
+   "url": "https://greyline2207.github.io/pc/Greyline-PC-Setup.exe?v=0.1.1"
   }
  }
 }
