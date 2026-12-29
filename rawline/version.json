@@ -1,6 +1,6 @@
 {
- "code": 10,
- "name": "1.9",
+ "code": 11,
+ "name": "1.9.1",
  "apk": "https://greyline2207.github.io/rawline/Rawline.apk",
- "notes": "Rawline now also opens on the iQOO 13, as a first version. It looks for the phone's other lenses, drops any the phone keeps closed, and carries video ISO past the sensor's own range up to 3200. On the Pixel 11 nothing changes in the picture."
+ "notes": "Fixes the crash on the iQOO 13, where the phone refused to describe one of its cameras. If a camera error comes up now, Rawline tries to recover instead of closing. After every update, a message now tells you what changed."
 }
