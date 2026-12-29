@@ -1,6 +1,6 @@
 {
- "code": 6,
- "name": "1.5",
+ "code": 7,
+ "name": "2.0",
  "apk": "https://greyline2207.github.io/hisaab/Hisaab.apk",
- "notes": "Faster and steadier: smaller app, crash reports you can send to Greyline in one tap, and behind-the-scenes fixes."
+ "notes": "Hisaab is now Finance Tracker: native app with an iPhone-style glass design. Accounts, cards, transfers, investments and SIPs, budgets, goals, debts and EMIs, net worth, profiles and any currency. Your data and the UPI swipe sorter come along."
 }
