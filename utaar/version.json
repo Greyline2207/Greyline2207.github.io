@@ -1,6 +1,6 @@
 {
- "code": 1,
- "name": "1.0",
+ "code": 2,
+ "name": "1.1",
  "apk": "https://greyline2207.github.io/utaar/Utaar.apk",
- "notes": "First version: paste or share a link and the video saves in the highest quality, with a gallery that shows which app each one came from."
+ "notes": "Works on more sites. When a link fails, tap Open page, sign in or play the video there, then tap Download this video."
 }
