@@ -1,11 +1,11 @@
 {
- "version": "0.1.3",
- "notes": "6 new software: Grade Lab, Script to 3D Film, Hologram Window, Air Orchestra, Dream World and Family Time Capsule. You can also choose which camera to use",
- "pub_date": "2026-12-30T06:27:20Z",
+ "version": "0.1.4",
+ "notes": "New: Set Monitor. Watch, switch and record up to 4 cameras at once. Fixed: Grade Lab S-Log3 colours",
+ "pub_date": "2026-12-30T07:20:54Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHNqRmUyRGFhWjN4bmVVeDVLMFhQSS8wQkhvYkNYUUd5c0lxYnhUZFBxRzloWWRyUERwVGI3TEJYRnZEdDduNE80NDJzZEJYdHNvc3dzMUszQUhwdW1lZGlTT1FXK1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2OTM5CWZpbGU6R3JleWxpbmUgQ29tbWFuZCBDZW50ZXJfMC4xLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zClNmREM3bnozaGx3N01DNDRVTmM4ZHdENkFNMHhjcXJYNW1icnp3eDk1dzEvRXdMMjEzaXpvVC9lcU5WMzV2OWpjaHArU0lXbHhUa2ZBZ1ZXRUZYZUFBPT0K",
-   "url": "https://greyline2207.github.io/pc/Greyline-PC-Setup.exe?v=0.1.3"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOHNqRmUyRGFhWjdEQlVGTnBSeEYzTU1LMHRRMThFcXZVd1NsSjdRd0RvcXJhOVNpUW9zalgrQVIvUzVnNlpLRmRqZDFOd2tpaWM2eFFMemhqVkkrWUxuVGY4VVo3ZUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEzNDQyCWZpbGU6R3JleWxpbmUgQ29tbWFuZCBDZW50ZXJfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40CjFaSkVRWFRBbnVYdkV3STNIQ2JTWE9mWDZpcm5CWGNhNHFBUTJyamVCcXZiRWJrRWk5TTlBOXhaOVZON0VKbk5QOWlheVRhUTlSUDA3bWdzSXdOUkNBPT0K",
+   "url": "https://greyline2207.github.io/pc/Greyline-PC-Setup.exe?v=0.1.4"
   }
  }
 }
